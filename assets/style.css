@@ -1,6 +1,6 @@
 :root {
     --bg: #0b0f17; --card: #151c28; --line: #253044; --fg: #eef2f8;
-    --muted: #93a1b8; --accent: #ffd166; --coupang: #ff5a5f; --toss: #3182f6;
+    --muted: #93a1b8; --accent: #ffd166; --coupang: #ff5a5f; --toss: #3182f6; --naver: #03c75a;
 }
 * { box-sizing: border-box; }
 body {
@@ -41,6 +41,7 @@ body {
 .card .acts { display: flex; gap: 8px; margin-top: 9px; flex-wrap: wrap; }
 .btn { flex: 1 1 0; text-align: center; padding: 10px 8px; border-radius: 10px;
              text-decoration: none; font-weight: 700; font-size: 14px; color: #fff; }
+.btn.naver { background: var(--naver); }
 .btn.coupang { background: var(--coupang); }
 .btn.toss { background: var(--toss); }
 .btn.check { background: #3a4658; color: var(--muted); }

@@ -52,7 +52,7 @@
       const acts = document.createElement("div"); acts.className = "acts";
           (item.links || []).forEach((l) => {
                   const a = document.createElement("a");
-                  a.className = "btn " + (l.network === "toss" ? "toss" : "coupang");
+                  a.className = "btn " + (l.network === "naver_creatorshop" ? "naver" : l.network === "toss" ? "toss" : "coupang");
                   a.href = l.url; a.target = "_blank"; a.rel = "nofollow sponsored noopener";
                   a.textContent = (l.label || l.network) + "에서 보기";
                   acts.appendChild(a);

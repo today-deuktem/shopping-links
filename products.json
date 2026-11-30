@@ -1,6 +1,26 @@
 {
-  "updated_at": "2026-11-17T05:55:00+09:00",
-  "disclosure": "이 페이지의 링크는 쿠팡파트너스 및 토스쇼핑 쉐어링크 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.",
+  "updated_at": "2026-12-01T01:22:27+09:00",
+  "disclosure": "이 페이지의 링크는 네이버 쇼핑 커넥트(크리에이터샵), 쿠팡파트너스, 토스쇼핑 쉐어링크 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.",
   "contact": "",
-  "items": []
+  "items": [
+    {
+      "no": 1,
+      "code": "#001",
+      "title": "바니블라썸 극세사 밍크 아기 수면조끼 겨울 수면잠옷",
+      "price": 25900,
+      "price_text": "25,900원",
+      "category": "육아",
+      "image": "",
+      "links": [
+        {
+          "network": "naver_creatorshop",
+          "label": "네이버",
+          "url": "https://brandconnect.naver.com/affiliates/1021036594640386?channelProductNo=4670379851&ac=crtshp&cid=1018489198251776"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-11-30T16:22:21.141Z",
+      "status": "ok"
+    }
+  ]
 }
