@@ -1,8 +1,46 @@
 {
-  "updated_at": "2026-12-01T01:25:10+09:00",
+  "updated_at": "2026-12-01T14:10:58+09:00",
   "disclosure": "이 페이지의 링크는 네이버 쇼핑 커넥트(크리에이터샵) 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.",
   "contact": "",
   "items": [
+    {
+      "no": 3,
+      "code": "#003",
+      "title": "모티 벙어리 장갑 유아장갑",
+      "price": 4410,
+      "price_text": "4,410원",
+      "category": "육아",
+      "image": "",
+      "links": [
+        {
+          "network": "naver_creatorshop",
+          "label": "네이버",
+          "url": "https://brandconnect.naver.com/affiliates/1018490375046144?channelProductNo=5958292734&ac=crtshp&cid=1018489198251776"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-01T05:10:57.711Z",
+      "status": "ok"
+    },
+    {
+      "no": 2,
+      "code": "#002",
+      "title": "쿠첸 가열식 신생아 아기 가습기 CSH-PS030E",
+      "price": 160000,
+      "price_text": "160,000원",
+      "category": "육아",
+      "image": "https://shopping-phinf.pstatic.net/main_9128025/91280251202.jpg",
+      "links": [
+        {
+          "network": "naver_creatorshop",
+          "label": "네이버",
+          "url": "https://brandconnect.naver.com/affiliates/1018490077430528?channelProductNo=13735739838&ac=crtshp&cid=1018489198251776"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-01T05:10:57.711Z",
+      "status": "ok"
+    },
     {
       "no": 1,
       "code": "#001",
