@@ -39,7 +39,8 @@ main { padding: 0 0 8px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; transition: border-color .15s ease, transform .15s ease; }
 .card:active { transform: scale(.995); border-color: #3a4a66; }
 .hit { display: block; padding: 12px 12px 14px; text-decoration: none; color: inherit; }
-.thumb { width: 96px; height: 96px; border-radius: 14px; object-fit: cover; background: #1d2634; float: left; margin: 0 12px 8px 0; }
+.head { display: flex; gap: 12px; align-items: flex-start; }
+.thumb { width: 84px; height: 84px; flex: 0 0 84px; border-radius: 14px; object-fit: cover; background: #1d2634; }
 .thumb-ico { display: grid; place-items: center; font-size: 40px; line-height: 1; background: linear-gradient(145deg, #223049, #1a2434); }
 .body { min-width: 0; overflow: hidden; }
 .top { display: flex; gap: 8px; align-items: center; margin-bottom: 2px; }
@@ -47,15 +48,15 @@ main { padding: 0 0 8px; }
 .cat { font-size: 11px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 7px; }
 .title { margin: 2px 0 7px; font-size: 15px; font-weight: 700; line-height: 1.4;
          display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.badges { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: 7px; }
+.badges { display: flex; flex-wrap: wrap; gap: 5px; }
 .badge { font-size: 11.5px; font-weight: 700; padding: 3px 8px; border-radius: 7px; line-height: 1.4; }
 .badge.off { background: rgba(255,90,95,.16); color: #ff8b8f; }
 .badge.coupon { background: rgba(255,176,32,.16); color: #ffc860; }
 .badge.ship { background: rgba(78,161,255,.16); color: #8cc4ff; }
 .badge.plain { background: #1f2a3b; color: var(--muted); }
-.price { margin: 0 0 10px; font-size: 14px; color: var(--muted); clear: both; }
-.price s { color: #6f7f96; font-size: 13px; }
-.price strong { color: #fff; font-size: 19px; font-weight: 800; letter-spacing: -0.01em; }
+.price { margin: 10px 0 10px; font-size: 14px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.price s { color: #6f7f96; font-size: 13px; margin-right: 6px; }
+.price strong { color: #fff; font-size: 19px; font-weight: 800; letter-spacing: -0.01em; margin-right: 5px; }
 .price .note { font-size: 11.5px; color: #6f7f96; }
 .cta { display: block; text-align: center; background: var(--naver); color: #06210f;
        font-weight: 800; font-size: 14.5px; padding: 11px 10px; border-radius: 11px; }
