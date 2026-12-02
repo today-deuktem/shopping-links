@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T14:10:58+09:00",
+  "updated_at": "2026-12-03T03:50:00+09:00",
   "disclosure": "이 페이지의 링크는 네이버 쇼핑 커넥트(크리에이터샵) 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.",
   "contact": "",
   "items": [
@@ -7,9 +7,17 @@
       "no": 3,
       "code": "#003",
       "title": "모티 벙어리 장갑 유아장갑",
+      "category": "육아",
+      "icon": "🧤",
       "price": 4410,
       "price_text": "4,410원",
-      "category": "육아",
+      "list_price": 9800,
+      "list_price_text": "9,800원",
+      "discount_rate": 55,
+      "final_price": 3960,
+      "final_price_text": "3,960원",
+      "coupon_text": "쿠폰 3,000원",
+      "shipping_text": "",
       "image": "",
       "links": [
         {
@@ -26,9 +34,17 @@
       "no": 2,
       "code": "#002",
       "title": "쿠첸 가열식 신생아 아기 가습기 CSH-PS030E",
+      "category": "육아",
+      "icon": "",
       "price": 160000,
       "price_text": "160,000원",
-      "category": "육아",
+      "list_price": 250000,
+      "list_price_text": "250,000원",
+      "discount_rate": 36,
+      "final_price": 147870,
+      "final_price_text": "147,870원",
+      "coupon_text": "",
+      "shipping_text": "무료배송",
       "image": "https://shopping-phinf.pstatic.net/main_9128025/91280251202.jpg",
       "links": [
         {
@@ -45,9 +61,17 @@
       "no": 1,
       "code": "#001",
       "title": "바니블라썸 극세사 밍크 아기 수면조끼 겨울 수면잠옷",
+      "category": "육아",
+      "icon": "🌙",
       "price": 25900,
       "price_text": "25,900원",
-      "category": "육아",
+      "list_price": null,
+      "list_price_text": "",
+      "discount_rate": null,
+      "final_price": 25900,
+      "final_price_text": "25,900원",
+      "coupon_text": "",
+      "shipping_text": "",
       "image": "",
       "links": [
         {
