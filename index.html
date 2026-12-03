@@ -46,6 +46,11 @@
   <h2 class="sec">이번 주 득템 TOP 3</h2>
   <p class="sec-note">카드를 누르면 네이버 최저가로 바로 이동합니다. <span class="no-keep">번호는 영상에서 말한 그 번호예요.</span></p>
 
+  <div id="searchStatus" class="search-status" hidden>
+    <span id="searchStatusText"></span>
+    <button id="resetSearch" type="button">전체 보기</button>
+  </div>
+
   <section id="list" class="grid" aria-label="이번 주 상품">
     <article class="card" data-no="3" data-code="#003" data-title="모티 벙어리 장갑 유아장갑">
       <a class="hit" href="https://brandconnect.naver.com/affiliates/1018490375046144?channelProductNo=5958292734&ac=crtshp&cid=1018489198251776" rel="nofollow sponsored">
@@ -100,10 +105,11 @@
 
   <details class="find">
     <summary><span aria-hidden="true">🔍</span> 영상에 나온 번호로 찾기</summary>
-    <div class="search">
+    <form id="searchForm" class="search" role="search">
       <input id="q" type="search" inputmode="search" placeholder="#003 또는 3" autocomplete="off" aria-label="상품 번호 또는 이름으로 검색">
-      <button id="clear" type="button" aria-label="검색어 지우기">✕</button>
-    </div>
+      <button id="clear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+      <button id="go" type="submit">찾기</button>
+    </form>
     <p class="hint">영상에서 말한 번호를 그대로 입력하세요. 예: <code>#003</code> 또는 <code>3</code></p>
   </details>
 
