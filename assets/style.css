@@ -1,6 +1,6 @@
 :root {
   --bg: #0b0f17; --card: #151c28; --line: #253044; --fg: #eef2f8;
-  --muted: #93a1b8; --accent: #ffd166; --coupang: #ff5a5f; --toss: #3182f6; --naver: #03c75a;
+  --muted: #93a1b8; --accent: #ffd166; --coupang: #ff5a5f; --toss: #3182f6; --naver: #03c75a; --segye: #7aa2ff;
   --discount: #ff5a5f; --coupon: #ffb020; --ship: #4ea1ff;
 }
 * { box-sizing: border-box; }
@@ -117,3 +117,9 @@ main { padding: 0 0 8px; }
 .ft { padding: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
 .ft p { margin: 0 0 8px; }
 .ft a { color: var(--muted); }
+
+/* 세시간전(숙소) */
+.cta.segye { background: var(--segye); color: #0b1530; }
+.feat { margin: 10px 0 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
+.top-notice { margin: 0; padding: 9px 18px; background: #151c28; border-bottom: 1px solid var(--line);
+              color: #b7c3d8; font-size: 12px; line-height: 1.5; }
