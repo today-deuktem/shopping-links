@@ -1,6 +1,6 @@
 # shopping-links
 
-오늘도득템 링크인바이오 — 삼남매 아빠가 고른 육아·살림템 최저가 링크(GitHub Pages 정적 페이지).
+오늘도득템 링크인바이오 — 삼남매 아빠가 고른 육아·살림템 링크(GitHub Pages 정적 페이지).
 
 - 사이트: https://today-deuktem.github.io/shopping-links/
 - 데이터: https://today-deuktem.github.io/shopping-links/products.json
