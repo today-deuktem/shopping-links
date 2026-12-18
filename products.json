@@ -1,8 +1,170 @@
 {
-  "updated_at": "2026-12-14T12:49:17+09:00",
+  "updated_at": "2026-12-18T11:11:56+09:00",
   "disclosure": "이 페이지의 링크는 네이버 쇼핑 커넥트(크리에이터샵) 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.",
   "contact": "",
   "items": [
+    {
+      "no": 14,
+      "code": "#014",
+      "title": "세탁기 자석 세탁실 선반 틈새 수납 붙이는 냉장고 선반 2단",
+      "category": "생활",
+      "icon": "🧺",
+      "price": 22900,
+      "price_text": "22,900원",
+      "list_price": 29900,
+      "list_price_text": "29,900원",
+      "discount_rate": 23,
+      "final_price": 22900,
+      "final_price_text": "22,900원",
+      "coupon_text": "",
+      "shipping_text": "배송비 3,000원",
+      "image": "",
+      "links": [
+        {
+          "network": "naver_creatorshop",
+          "label": "네이버",
+          "url": "https://brandconnect.naver.com/affiliates/1018489733698625?channelProductNo=10776278558&ac=crtshp&cid=1018489198251776"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-18T02:11:56.000Z",
+      "status": "ok"
+    },
+    {
+      "no": 13,
+      "code": "#013",
+      "title": "베베숲 홈 유아 세탁세제 브리즈가든향 리필 1L 3개",
+      "category": "생활",
+      "icon": "🧴",
+      "price": 45200,
+      "price_text": "45,200원",
+      "list_price": 65700,
+      "list_price_text": "65,700원",
+      "discount_rate": 31,
+      "final_price": 45200,
+      "final_price_text": "45,200원",
+      "coupon_text": "",
+      "shipping_text": "",
+      "image": "",
+      "links": [
+        {
+          "network": "naver_creatorshop",
+          "label": "네이버",
+          "url": "https://brandconnect.naver.com/affiliates/1018490224165346?channelProductNo=9817274587&ac=crtshp&cid=1018489198251776"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-18T02:11:56.000Z",
+      "status": "ok"
+    },
+    {
+      "no": 12,
+      "code": "#012",
+      "title": "이지앤프리 국내생산 이유식용기 튼튼이웨이브킵 3칸 1700ml 1+1 나눔용기",
+      "category": "육아",
+      "icon": "🥡",
+      "price": 10900,
+      "price_text": "10,900원",
+      "list_price": 28000,
+      "list_price_text": "28,000원",
+      "discount_rate": 61,
+      "final_price": 10900,
+      "final_price_text": "10,900원",
+      "coupon_text": "",
+      "shipping_text": "",
+      "image": "",
+      "links": [
+        {
+          "network": "naver_creatorshop",
+          "label": "네이버",
+          "url": "https://brandconnect.naver.com/affiliates/1018489923002662?channelProductNo=7939574243&ac=crtshp&cid=1018489198251776"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-18T02:11:56.000Z",
+      "status": "ok"
+    },
+    {
+      "no": 11,
+      "code": "#011",
+      "title": "국산 유기농 포리지 오트밀 400g 롤드 퀵 오트 압착 귀리 아기 이유식 오버나이트 오나오",
+      "category": "육아",
+      "icon": "🥣",
+      "price": 6900,
+      "price_text": "6,900원",
+      "list_price": 9000,
+      "list_price_text": "9,000원",
+      "discount_rate": 23,
+      "final_price": 6900,
+      "final_price_text": "6,900원",
+      "coupon_text": "",
+      "shipping_text": "배송비 3,000원",
+      "image": "",
+      "links": [
+        {
+          "network": "naver_creatorshop",
+          "label": "네이버",
+          "url": "https://brandconnect.naver.com/affiliates/1018489923002656?channelProductNo=3273956372&ac=crtshp&cid=1018489198251776"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-18T02:11:56.000Z",
+      "status": "ok"
+    },
+    {
+      "no": 10,
+      "code": "#010",
+      "title": "베이비클로 아기 자기주도 이유식 방수 턱받이 가운 앞치마 곰베이지",
+      "category": "육아",
+      "icon": "🍼",
+      "price": 19800,
+      "price_text": "19,800원",
+      "list_price": 26800,
+      "list_price_text": "26,800원",
+      "discount_rate": 26,
+      "final_price": 19800,
+      "final_price_text": "19,800원",
+      "coupon_text": "",
+      "shipping_text": "",
+      "image": "",
+      "links": [
+        {
+          "network": "naver_creatorshop",
+          "label": "네이버",
+          "url": "https://brandconnect.naver.com/affiliates/1018489923002660?channelProductNo=4771340660&ac=crtshp&cid=1018489198251776"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-18T02:11:56.000Z",
+      "status": "ok"
+    },
+    {
+      "no": 9,
+      "code": "#009",
+      "title": "소르르 데일리 형상기억 암막커튼 방한 방풍 거실 맞춤제작 민자형 안방 반창 170",
+      "category": "생활",
+      "icon": "🪟",
+      "price": 20900,
+      "price_text": "20,900원",
+      "list_price": 25900,
+      "list_price_text": "25,900원",
+      "discount_rate": 19,
+      "final_price": 20900,
+      "final_price_text": "20,900원",
+      "coupon_text": "",
+      "shipping_text": "",
+      "image": "",
+      "links": [
+        {
+          "network": "naver_creatorshop",
+          "label": "네이버",
+          "url": "https://brandconnect.naver.com/affiliates/1018489539355298?channelProductNo=5767653778&ac=crtshp&cid=1018489198251776"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-18T02:11:56.000Z",
+      "status": "ok"
+    },
     {
       "no": 8,
       "code": "#008",
@@ -177,13 +339,13 @@
       "title": "쿠첸 가열식 신생아 아기 가습기 CSH-PS030E",
       "category": "육아",
       "icon": "",
-      "price": 130000,
-      "price_text": "130,000원",
+      "price": 160000,
+      "price_text": "160,000원",
       "list_price": 250000,
       "list_price_text": "250,000원",
-      "discount_rate": 48,
-      "final_price": 130000,
-      "final_price_text": "130,000원",
+      "discount_rate": 36,
+      "final_price": 160000,
+      "final_price_text": "160,000원",
       "coupon_text": "",
       "shipping_text": "무료배송",
       "image": "https://shopping-phinf.pstatic.net/main_9128025/91280251202.jpg",
