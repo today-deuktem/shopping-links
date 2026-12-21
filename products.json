@@ -4,6 +4,87 @@
   "contact": "",
   "items": [
     {
+      "no": 17,
+      "code": "#017",
+      "title": "오르니 돌 아기 바라클라바 곰돌이 유아 겨울 방한 모자",
+      "category": "육아",
+      "icon": "🧸",
+      "price": 12900,
+      "price_text": "12,900원",
+      "list_price": 22900,
+      "list_price_text": "22,900원",
+      "discount_rate": 43,
+      "final_price": 12900,
+      "final_price_text": "12,900원",
+      "coupon_text": "",
+      "shipping_text": "배송비 3,000원",
+      "image": "",
+      "links": [
+        {
+          "network": "naver_creatorshop",
+          "label": "네이버",
+          "url": "https://brandconnect.naver.com/affiliates/1030388551911232?channelProductNo=13840431652&ac=crtshp&cid=1018489198251776"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-21T09:30:00+09:00",
+      "status": "ok"
+    },
+    {
+      "no": 16,
+      "code": "#016",
+      "title": "누빔 퍼 설빔 아기 귀도리 귀마개 목도리",
+      "category": "육아",
+      "icon": "🎀",
+      "price": 11960,
+      "price_text": "11,960원",
+      "list_price": 13000,
+      "list_price_text": "13,000원",
+      "discount_rate": 8,
+      "final_price": 11960,
+      "final_price_text": "11,960원",
+      "coupon_text": "",
+      "shipping_text": "배송비 3,000원",
+      "image": "",
+      "links": [
+        {
+          "network": "naver_creatorshop",
+          "label": "네이버",
+          "url": "https://brandconnect.naver.com/affiliates/1030388551911233?channelProductNo=5202896927&ac=crtshp&cid=1018489198251776"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-21T09:30:00+09:00",
+      "status": "ok"
+    },
+    {
+      "no": 15,
+      "code": "#015",
+      "title": "주누하우스 국산 아동 페이크 목폴라 넥워머 주니어 초등 아기 유아 머플러 반폴라",
+      "category": "육아",
+      "icon": "🧣",
+      "price": 4900,
+      "price_text": "4,900원",
+      "list_price": 4900,
+      "list_price_text": "4,900원",
+      "discount_rate": 0,
+      "final_price": 4900,
+      "final_price_text": "4,900원",
+      "coupon_text": "",
+      "shipping_text": "배송비 3,000원",
+      "image": "",
+      "links": [
+        {
+          "network": "naver_creatorshop",
+          "label": "네이버",
+          "url": "https://brandconnect.naver.com/affiliates/1030388551915328?channelProductNo=5187346569&ac=crtshp&cid=1018489198251776"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-21T09:30:00+09:00",
+      "status": "ok"
+    },
+    {
       "no": 14,
       "code": "#014",
       "title": "세탁기 자석 세탁실 선반 틈새 수납 붙이는 냉장고 선반 2단",
