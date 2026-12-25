@@ -1,8 +1,62 @@
 {
-  "updated_at": "2026-12-21T09:30:00+09:00",
+  "updated_at": "2026-12-25T14:27:41+09:00",
   "disclosure": "이 페이지의 링크는 네이버 쇼핑 커넥트(크리에이터샵) 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다.",
   "contact": "",
   "items": [
+    {
+      "no": 19,
+      "code": "#019",
+      "title": "[홍현희 Pick] 벨베이비 자석 블럭 블록 매직 큐브 자석교구 유아 네모 블록",
+      "category": "육아",
+      "icon": "🧲",
+      "price": 41200,
+      "price_text": "41,200원",
+      "list_price": 65000,
+      "list_price_text": "65,000원",
+      "discount_rate": 36,
+      "final_price": 41200,
+      "final_price_text": "41,200원",
+      "coupon_text": "",
+      "shipping_text": "무료배송",
+      "image": "",
+      "links": [
+        {
+          "network": "naver_creatorshop",
+          "label": "네이버",
+          "url": "https://brandconnect.naver.com/affiliates/1031680974672193?channelProductNo=9132700311&ac=crtshp&cid=1018489198251776"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-25T14:27:41+09:00",
+      "status": "ok"
+    },
+    {
+      "no": 18,
+      "code": "#018",
+      "title": "아띠래빗 유아 자석보드 칠판 아기 화이트보드 탈부착 풀세트",
+      "category": "육아",
+      "icon": "🖍️",
+      "price": 29900,
+      "price_text": "29,900원",
+      "list_price": 43900,
+      "list_price_text": "43,900원",
+      "discount_rate": 31,
+      "final_price": 29900,
+      "final_price_text": "29,900원",
+      "coupon_text": "",
+      "shipping_text": "무료배송",
+      "image": "",
+      "links": [
+        {
+          "network": "naver_creatorshop",
+          "label": "네이버",
+          "url": "https://brandconnect.naver.com/affiliates/1031681617949184?channelProductNo=11948038980&ac=crtshp&cid=1018489198251776"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-25T14:27:41+09:00",
+      "status": "ok"
+    },
     {
       "no": 17,
       "code": "#017",
