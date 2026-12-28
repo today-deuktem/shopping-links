@@ -120,6 +120,7 @@ main { padding: 0 0 8px; }
 
 /* 세시간전(숙소) */
 .cta.segye { background: var(--segye); color: #0b1530; }
+.cta.coupang { background: var(--coupang); color: #2b0506; }
 .feat { margin: 10px 0 0; color: var(--muted); font-size: 13px; line-height: 1.45; }
 .top-notice { margin: 0; padding: 9px 18px; background: #151c28; border-bottom: 1px solid var(--line);
               color: #b7c3d8; font-size: 12px; line-height: 1.5; }
