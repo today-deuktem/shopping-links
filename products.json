@@ -1,8 +1,62 @@
 {
-  "updated_at": "2026-12-28T22:03:52+09:00",
+  "updated_at": "2026-12-29T11:18:00+09:00",
   "disclosure": "이 페이지의 링크는 네이버 쇼핑 커넥트(크리에이터샵) 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다. 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "contact": "",
   "items": [
+    {
+      "no": 23,
+      "code": "#023",
+      "title": "보만 무선 진공쌀통 원터치 쌀보관통 (12kg, 반투명)",
+      "category": "살림",
+      "icon": "🍚",
+      "price": 59900,
+      "price_text": "59,900원",
+      "list_price": 129000,
+      "list_price_text": "129,000원",
+      "discount_rate": 53,
+      "final_price": 59900,
+      "final_price_text": "59,900원",
+      "coupon_text": "",
+      "shipping_text": "무료배송",
+      "image": "https://shop-phinf.pstatic.net/20260327_72/1774589032921FzfbB_PNG/39392586034591000_1015061189.png?type=o1000",
+      "links": [
+        {
+          "network": "naver_creatorshop",
+          "label": "네이버",
+          "url": "https://brandconnect.naver.com/affiliates/1033050477880416?channelProductNo=13105084247&ac=crtshp&cid=1018489198251776"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-29T11:18:00+09:00",
+      "status": "ok"
+    },
+    {
+      "no": 22,
+      "code": "#022",
+      "title": "3M 스카치브라이트 올인원 욕실청소용 크린스틱 핸들 + 리필 12+3입",
+      "category": "살림",
+      "icon": "🧽",
+      "price": 17900,
+      "price_text": "17,900원",
+      "list_price": 30100,
+      "list_price_text": "30,100원",
+      "discount_rate": 40,
+      "final_price": 17900,
+      "final_price_text": "17,900원",
+      "coupon_text": "",
+      "shipping_text": "배송비 3,000원",
+      "image": "https://shop-phinf.pstatic.net/20260922_54/1790045275213iAdUc_JPEG/37037091401229333_672796934.jpg?type=o1000",
+      "links": [
+        {
+          "network": "naver_creatorshop",
+          "label": "네이버",
+          "url": "https://brandconnect.naver.com/affiliates/1033050477880417?channelProductNo=11520957989&ac=crtshp&cid=1018489198251776"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-29T11:18:00+09:00",
+      "status": "ok"
+    },
     {
       "no": 21,
       "code": "#021",
