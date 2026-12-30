@@ -1,8 +1,62 @@
 {
-  "updated_at": "2026-12-30T09:48:54+09:00",
+  "updated_at": "2026-12-30T23:27:01+09:00",
   "disclosure": "이 페이지의 링크는 네이버 쇼핑 커넥트(크리에이터샵) 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다. 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "contact": "",
   "items": [
+    {
+      "no": 27,
+      "code": "#027",
+      "title": "코멧 실리콘 물빠짐 식기건조 매트 특대형 (58 x 43cm, 1단)",
+      "category": "주방",
+      "icon": "🍽️",
+      "price": 7190,
+      "price_text": "7,190원",
+      "list_price": null,
+      "list_price_text": "",
+      "discount_rate": null,
+      "final_price": 7190,
+      "final_price_text": "7,190원",
+      "coupon_text": "",
+      "shipping_text": "무료배송",
+      "image": "",
+      "links": [
+        {
+          "network": "coupang_partners",
+          "label": "쿠팡",
+          "url": "https://link.coupang.com/a/jUgBy8VUfk"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-30T23:27:01+09:00",
+      "status": "ok"
+    },
+    {
+      "no": 26,
+      "code": "#026",
+      "title": "GAMJA 스핀 캔 오프너 (혼합색상)",
+      "category": "주방",
+      "icon": "🥫",
+      "price": 9900,
+      "price_text": "9,900원",
+      "list_price": null,
+      "list_price_text": "",
+      "discount_rate": null,
+      "final_price": 9900,
+      "final_price_text": "9,900원",
+      "coupon_text": "",
+      "shipping_text": "무료배송",
+      "image": "",
+      "links": [
+        {
+          "network": "coupang_partners",
+          "label": "쿠팡",
+          "url": "https://link.coupang.com/a/jUgBy3jr5g"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-30T23:27:01+09:00",
+      "status": "ok"
+    },
     {
       "no": 25,
       "code": "#025",
