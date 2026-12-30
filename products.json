@@ -1,8 +1,62 @@
 {
-  "updated_at": "2026-12-29T11:18:00+09:00",
+  "updated_at": "2026-12-30T09:48:54+09:00",
   "disclosure": "이 페이지의 링크는 네이버 쇼핑 커넥트(크리에이터샵) 활동의 일환으로, 구매 시 일정액의 수수료를 제공받습니다. 이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "contact": "",
   "items": [
+    {
+      "no": 25,
+      "code": "#025",
+      "title": "코멕스 식빵보관용기 3.6L (3.6L 옵션 선택)",
+      "category": "주방",
+      "icon": "🍞",
+      "price": 6100,
+      "price_text": "6,100원",
+      "list_price": null,
+      "list_price_text": "",
+      "discount_rate": null,
+      "final_price": 6100,
+      "final_price_text": "6,100원",
+      "coupon_text": "",
+      "shipping_text": "무료배송",
+      "image": "",
+      "links": [
+        {
+          "network": "coupang_partners",
+          "label": "쿠팡",
+          "url": "https://link.coupang.com/a/jTj0qwsVyK"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-30T09:48:54+09:00",
+      "status": "ok"
+    },
+    {
+      "no": 24,
+      "code": "#024",
+      "title": "NEW 김치자르미 이지컷 1500ml",
+      "category": "주방",
+      "icon": "🥬",
+      "price": 12490,
+      "price_text": "12,490원",
+      "list_price": null,
+      "list_price_text": "",
+      "discount_rate": null,
+      "final_price": 12490,
+      "final_price_text": "12,490원",
+      "coupon_text": "",
+      "shipping_text": "무료배송",
+      "image": "",
+      "links": [
+        {
+          "network": "coupang_partners",
+          "label": "쿠팡",
+          "url": "https://link.coupang.com/a/jTj0qp7Upo"
+        }
+      ],
+      "video_url": "",
+      "added_at": "2026-12-30T09:48:54+09:00",
+      "status": "ok"
+    },
     {
       "no": 23,
       "code": "#023",
